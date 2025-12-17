@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/itrax/static/css/main.b0a641c6.css",
-    "main.js": "/itrax/static/js/main.16db97df.js",
-    "static/js/453.d7446e4a.chunk.js": "/itrax/static/js/453.d7446e4a.chunk.js",
-    "static/media/logo.png": "/itrax/static/media/logo.944b6bb15b940cdd9ba0.png",
-    "index.html": "/itrax/index.html",
-    "main.b0a641c6.css.map": "/itrax/static/css/main.b0a641c6.css.map",
-    "main.16db97df.js.map": "/itrax/static/js/main.16db97df.js.map",
-    "453.d7446e4a.chunk.js.map": "/itrax/static/js/453.d7446e4a.chunk.js.map"
+    "main.css": "/iTrax/static/css/main.b0a641c6.css",
+    "main.js": "/iTrax/static/js/main.a9dbf746.js",
+    "static/js/453.d7446e4a.chunk.js": "/iTrax/static/js/453.d7446e4a.chunk.js",
+    "static/media/logo.png": "/iTrax/static/media/logo.944b6bb15b940cdd9ba0.png",
+    "index.html": "/iTrax/index.html",
+    "main.b0a641c6.css.map": "/iTrax/static/css/main.b0a641c6.css.map",
+    "main.a9dbf746.js.map": "/iTrax/static/js/main.a9dbf746.js.map",
+    "453.d7446e4a.chunk.js.map": "/iTrax/static/js/453.d7446e4a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b0a641c6.css",
-    "static/js/main.16db97df.js"
+    "static/js/main.a9dbf746.js"
   ]
 }
